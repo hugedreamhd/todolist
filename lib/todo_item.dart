@@ -47,7 +47,7 @@ class TodoItem extends StatelessWidget {
                 // 그럼 상인 다이얼로그가 예 아니오로 답변을 주는 식.
                 // 상인다이얼로그가 "답변 해준 값"이 isDelete에 담기는 형식입니다.
                 bool? isDelete =  await siDialog(context, '삭제', '정말 삭제할까요?', false);
-                if(isDelete!) onDelete(todo);
+                if(isDelete == true) onDelete(todo);
               },
               child: const Icon(Icons.delete_forever),
             )
